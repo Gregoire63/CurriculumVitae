@@ -17,14 +17,15 @@
     "@vueuse/core": "^12.8.2",
     "@vueuse/motion": "^3.0.3",
     "@vueuse/nuxt": "^12.2.0",
-    "nuxt": "^4.5.2",
+    "nuxt": "^4.7.1",
     "nuxt-gtag": "^4.1.0",
     "pinia": "^3.0.4",
-    "vue": "^3.5.27",
+    "vue": "^3.5.46",
     "vue-router": "^4.6.4"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^9.3.0",
+    "@nuxt/devtools": "^3.4.4",
     "@nuxtjs/robots": "^5.7.0",
     "@nuxtjs/sitemap": "^7.6.0",
     "@types/node": "^25.2.1",
@@ -35,13 +36,11 @@
     "typescript": "^5.7.2"
   },
   "overrides": {
-    "@nuxt/devtools": "^3.4.1",
     "esbuild": "^0.28.1",
     "katex": "^0.18.2",
     "postcss": "^8.5.26",
     "readdir-glob": "^4.0.0",
-    "sharp": "^0.35.3",
-    "vite": "~8.3.8"
+    "sharp": "^0.35.3"
   },
   "engines": {
     "node": ">=22.12.0"
